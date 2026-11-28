@@ -54,8 +54,8 @@ curl --fail --silent --show-error \
 grep -Fq 'MantisBT was installed successfully.' /tmp/mantis-install-result
 test -f "$CONF"
 
-# Let Mantis derive its public URL from each request rather than preserving the
-# build-only loopback URL written by the web installer.
+# Remove the build-only loopback URL; first boot sets the address chosen by
+# the administrator before the site is made available.
 sed -i '/^\$g_path[[:space:]]*=/d' "$CONF"
 
 # change administrator name to admin

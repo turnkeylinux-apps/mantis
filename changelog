@@ -1,3 +1,10 @@
+turnkey-mantis-19.1 (1) turnkey; urgency=medium
+
+  * Configure the public HTTPS address during setup and allow changing it from
+    Confconsole, so Mantis uses the intended address in links and email.
+
+ -- Liraz Siri <liraz@liraz.org>  Sat, 28 Nov 2026 10:46:14 +0800
+
 turnkey-mantis-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
